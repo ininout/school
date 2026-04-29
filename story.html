@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스토리 챗봇 - 햇살 초등학교</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>📚 햇살 초등학교<br>도서관</h1>
+        <nav>
+            <a href="index.html">홈</a>
+            <a href="story.html" class="active">스토리(챗봇)</a>
+            <a href="game.html">재미있는 게임</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-box">
+            <section class="welcome-section">
+                <h2>도서관 챗봇</h2>
+                <p>궁금한 점이 있거나 읽고 싶은 책이 있다면 아래 창에 질문을 입력해 보세요.</p>
+            </section>
+
+            <div class="chat-container">
+                <div class="chat-box" id="chat-box">
+                    <div class="message bot">
+                        안녕하세요! 햇살 초등학교 도서관 챗봇입니다. 무엇을 도와드릴까요?
+                    </div>
+                </div>
+                <div class="input-area">
+                    <input type="text" id="user-input" placeholder="질문을 입력하세요..." onkeypress="handleKeyPress(event)">
+                    <button onclick="sendMessage()">전송</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>

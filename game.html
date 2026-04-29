@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게임 - 햇살 초등학교</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>📚 햇살 초등학교<br>도서관</h1>
+        <nav>
+            <a href="index.html">홈</a>
+            <a href="story.html">스토리(챗봇)</a>
+            <a href="game.html" class="active">재미있는 게임</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-box">
+            <section class="welcome-section">
+                <h2>재미있는 도서관 게임</h2>
+                <p>퀴즈를 풀고, 게임을 하면서 도서관과 친해져 볼까요?</p>
+            </section>
+
+            <!-- KDC 퀴즈 섹션 -->
+            <h3 class="game-section-title">1. KDC 분류 퀴즈</h3>
+            <div class="game-area">
+                <div class="score-display">점수: <span id="score">0</span> / 50</div>
+                <div class="quiz-card" id="quiz-card">
+                    <div class="quiz-question" id="question-text">문제 불러오는 중...</div>
+                    <div class="options" id="options-container">
+                        <!-- 버튼들이 동적으로 생성됨 -->
+                    </div>
+                    <div class="result-message" id="result-msg"></div>
+                </div>
+                <button id="next-btn" onclick="nextQuestion()" style="display:none; padding: 10px 20px; font-size: 1rem; background-color: var(--primary); color: white; border:none; border-radius: 5px; cursor: pointer; margin-top:10px;">다음 문제 ➔</button>
+            </div>
+
+            <!-- 슈팅 게임 섹션 -->
+            <h3 class="game-section-title">2. 책벌레 퇴치 슈팅 게임</h3>
+            <p style="margin-bottom: 10px; font-size: 0.9rem; color: #666;">
+                방향키(⬅️, ➡️)로 이동하고 스페이스바를 눌러 다가오는 책벌레를 물리치세요!
+            </p>
+            <canvas id="shootingGameCanvas" width="600" height="400"></canvas>
+            <div class="game-controls">
+                <button id="startGameBtn" class="start-btn" onclick="startShootingGame()">게임 시작</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
